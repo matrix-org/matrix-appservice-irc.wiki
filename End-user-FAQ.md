@@ -24,9 +24,9 @@ Then you can register/identify normally depending on the syntax of your network 
 
 For example freenode uses the syntaxes:
 
-* `identify [<nickname>] <password>
+* `identify [<nickname>] <password>`
     * where nickname is optional assuming you are identifying for your current nickname
-* `register <password> <email>
+* `register <password> <email>`
 
 ### And do it automatically?
 
