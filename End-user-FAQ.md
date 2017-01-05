@@ -8,7 +8,7 @@ Simply open it again, the appservice will join on invite. You can find it from u
 
 Say `!nick YourNewNicknameHere` in direct chat with the appservice user.
 
-## Why I don't get notifications from IRC pings?
+## Why don't I get notifications from IRC pings?
 
 Currently you have to add your IRC nick to your *keywords*. You can do this by opening *Settings* in *Riot Web* and under *NOTIFICATIONS* there is 
 
@@ -18,7 +18,7 @@ The word *keywords* is a link and by clicking it you can add/edit your keywords 
 
 ## How do I register/identify to NickServ?
 
-Start by opening a direct chat with NickServ. It's generally `@_<network>_NickServ:homeserver.example.org`, for example at freendode `@freenode_NickServ:matrix.org`. You can figure out the network prefix from https://github.com/matrix-org/matrix-appservice-irc/issues/208.
+Start by opening a direct chat with NickServ. It's generally `@_<network>_NickServ:homeserver.example.org`, though some networks omit the leading `_` like freenode: `@freenode_NickServ:matrix.org`. You can figure out the network prefix from https://github.com/matrix-org/matrix-appservice-irc/issues/208.
 
 Then you can register/identify normally depending on the syntax of your network which you can generally check by saying "help register" or "help identify".
 
@@ -30,6 +30,6 @@ For example freenode uses the syntaxes:
 
 ### And do it automatically?
 
-Again in direct chat with the appservice you can use `!savepass <string>` command to save a string that is sent in PASS command when your ghost (=your IRC-precense) connects if your network sends the PASS command to NickServ.
+Again in direct chat with the appservice you can use `!storepass <string>` command to save a string that is sent in PASS command when your ghost (=your IRC-presence) connects if your network sends the PASS command to NickServ.
 
-With freenode you can `!savepass nickname:password`, some only accept the `!savepass password` and some just ignore the command.
+With freenode you can `!storepass nickname:password`, some only accept the `!storepass password` and some just ignore the command.
