@@ -2,4 +2,4 @@ Some channels have opted to ban the Matrix IRC bridge to cut back on the large a
 
 # Freenode
 
-* ##ubuntu: Matrix users with the default `*[m]` nick still used are banned.
+* #ubuntu: Matrix users with the default `*[m]` nick still used are banned.
