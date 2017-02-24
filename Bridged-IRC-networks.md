@@ -1,6 +1,8 @@
-Split from [the network wishlist issue](https://github.com/matrix-org/matrix-appservice-irc/issues/208)
+Split from [the network wishlist issue](https://github.com/matrix-org/matrix-appservice-irc/issues/208).
 
 ## Hosted on matrix.org
+
+*Freenode and Moznet don't have the leading `_` as they are older than the practice of putting the underscore to the beginning.*
 
 <table>
     <tr>
@@ -8,8 +10,24 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <th>Room alias format</th>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>freenode</td>
+        <td>#freenode_#channame:matrix.org</td>
+    </tr>
+    <tr>
+        <td>Moznet</td>
+        <td>#moznet_#channame:matrix.org</td>
+    </tr>
+    <tr>
+        <td>OFTC</td>
+        <td>#_oftc_#channame:matrix.org</td>
+    </tr>
+    <tr>
+        <td>W3C</td>
+        <td>#_w3c_#channame:matrix.org</td>
+    </tr>
+    <tr>
+        <td>Snoonet</td>
+        <td>#_snoonet_#channame:matrix.org</td>
     </tr>
 </table>
 
