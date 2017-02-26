@@ -15,7 +15,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
     </tr>
     <tr>
         <td>Moznet</td>
-        <td>#moznet_#channame:matrix.org</td>
+        <td>#mozilla_#channame:matrix.org</td>
     </tr>
     <tr>
         <td>OFTC</td>
