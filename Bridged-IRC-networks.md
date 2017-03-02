@@ -22,10 +22,6 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>#_oftc_#channame:matrix.org</td>
     </tr>
     <tr>
-        <td>W3C</td>
-        <td>#_w3c_#channame:matrix.org</td>
-    </tr>
-    <tr>
         <td>Snoonet</td>
         <td>#_snoonet_#channame:matrix.org</td>
     </tr>
