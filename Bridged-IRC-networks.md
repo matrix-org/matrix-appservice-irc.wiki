@@ -29,6 +29,10 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>Snoonet</td>
         <td>#_snoonet_#channame:matrix.org</td>
     </tr>
+    <tr>
+        <td>GIMPNet</td>
+        <td>#_gimpnet_#channame:matrix.org</td>
+    </tr>
 </table>
 
 ## Hosted by network itself
