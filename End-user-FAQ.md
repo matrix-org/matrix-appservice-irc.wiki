@@ -18,7 +18,7 @@ The word *keywords* is a link and by clicking it you can add/edit your keywords 
 
 ## How do I register/identify to NickServ?
 
-Start by opening a direct chat with NickServ. It's generally `@_<network>_NickServ:homeserver.example.org`, though some networks omit the leading `_` like freenode: `@freenode_NickServ:matrix.org`. You can figure out the network prefix from https://github.com/matrix-org/matrix-appservice-irc/issues/208.
+Start by opening a direct chat with NickServ. It's generally `@_<network>_NickServ:homeserver.example.org`, though some networks omit the leading `_` like freenode: `@freenode_NickServ:matrix.org`. You can figure out the network prefix from [Bridged IRC networks](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks).
 
 Then you can register/identify normally depending on the syntax of your network which you can generally check by saying "help register" or "help identify".
 
