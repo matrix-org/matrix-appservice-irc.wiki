@@ -42,4 +42,8 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>hackint</td>
         <td>#channame:irc.hackint.org</td>
     </tr>
+    <tr>
+        <td>darkfasel (experimental)</td>
+        <td>#channame:darkfasel.net</td>
+    </tr>
 </table>
