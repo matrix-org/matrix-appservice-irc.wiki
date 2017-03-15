@@ -47,3 +47,15 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>#channame:darkfasel.net</td>
     </tr>
 </table>
+
+## Hosted by third party
+
+*These bridges naturally have an permission to exist or they wouldn't work for having too many connections which require I-line to fix.*
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Room alias format</th>
+        <th>Comment?</th>
+    </tr>
+</table>
