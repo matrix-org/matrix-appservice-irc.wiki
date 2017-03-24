@@ -1,0 +1,21 @@
+Both of these cases apply to Matrix rooms that are "bridged" to IRC channels.
+
+## Portal Rooms:
+Currently, there are rooms seen on Matrix, that often have only a single alias, local to the homeserver where the IRC bridge resides, which is prepended by the name of the IRC network:  
+
+i.e. `#freenode_#channel:matrix.org`.  
+
+Many of these rooms appear in the Matrix directory automatically. A user may join via such an alias, any channel on a bridged IRC network, that their Matrix client is able to join, or create. These rooms are treated as what are call "Portal" rooms. They provide a portal for Matrix users to join IRC channels as if they were a regular IRC user, on a traditional IRC client.  
+
+The Matrix users initially have no special status in a Matrix IRC portal room or IRC, unless given by IRC channel Operators. And, there may be other factors limiting who may join, such as needing an IRC "key", or invitation. In these rooms, the balance of power very much resides on the IRC channel, and the Matrix side purposefully doesn't try to intrude too much into that.
+
+The only way to get operator privileges on the Matrix-side for this kind of room is to ask the bridge operator (eg `#irc:matrix.org` for Freenode/Moznet/OFTC/Snoonet/etc) or, if ops syncing is enabled, to get your Matrix user chanop status (+o) in the channel.
+
+## Plumbed Rooms:
+Rooms that are created by a native Matrix user, grant the admin power to that user's MXID.  When this admin or another with sufficient power level subsequently gets permission to make the room bridged or "piped" into IRC, they are called "Plumbed" rooms.  A channel operator on the IRC side must give permission for the room to be "Plumbed".
+
+Other Matrix users can join, by alias, what appears to be a contemporary Matrix room.  But, it is also bridged to IRC.
+
+In this model, the balance of power very much resides on Matrix (it has to, as different networks have different ideas of "permissions" and only Matrix can serve as the mediator between them). The moderators of the room are Matrix users, and they can control guest access, where to plumb the room into, etc.
+
+The only way to get operator privileges on the Matrix-side for this kind of room is to ask the existing Matrix moderators in the room.
