@@ -7,6 +7,8 @@ i.e. `#freenode_#channel:matrix.org`.
 
 Many of these rooms appear in the Matrix directory automatically. A user may join via such an alias, any channel on a bridged IRC network, that their Matrix client is able to join, or create. These rooms are treated as what are call "Portal" rooms. They provide a portal for Matrix users to join IRC channels as if they were a regular IRC user, on a traditional IRC client.  
 
+One way to look at a Portal room, is from a typical use case of a IRC-crossover user, who just uses them as they would  use any other IRC client.  Except that how Matrix & IRC bridging works, it includes the functionality of an IRC "Bouncer" (BNC/ZNC), which is always connected.  And, there is no need to keep logs, as Matrix keeps content, server-side.  Many might not be aware of the advanced features of Matrix, especially on the IRC side, through the Portal.
+
 The Matrix users initially have no special status in a Matrix IRC portal room or IRC, unless given by IRC channel Operators. And, there may be other factors limiting who may join, such as needing an IRC "key", or invitation. In these rooms, the balance of power very much resides on the IRC channel, and the Matrix side purposefully doesn't try to intrude too much into that.
 
 The only way to get operator privileges on the Matrix-side for this kind of room is to ask the bridge operator (eg `#irc:matrix.org` for Freenode/Moznet/OFTC/Snoonet/etc) or, if ops syncing is enabled, to get your Matrix user chanop status (+o) in the channel.
