@@ -21,3 +21,8 @@ Other Matrix users can join, by alias, what appears to be just like any other co
 In this model, the balance of power very much resides on Matrix (it has to, as different networks have different ideas of "permissions" and only Matrix can serve as the mediator between them). The moderators of the room are Matrix users, and they can control guest access, where to plumb the room into, etc.
 
 The only way to get operator privileges on the Matrix-side for this kind of room is to ask the existing Matrix moderators in the room.
+
+## Current Discussion:
+
+There may be issue tracking that currently holds active discussion, regarding open issues, that is relevant to the content here.  What is ultimately decided may have effect upon what is described in these pages.  Currently, that seems to include:   
+[Mechanism for migrating portal rooms to plumbed rooms \#387](https://github.com/matrix-org/matrix-appservice-irc/issues/387)
