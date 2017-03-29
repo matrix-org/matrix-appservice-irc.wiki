@@ -25,4 +25,3 @@ The only way to get operator privileges on the Matrix-side for this kind of room
 ## Current Discussion:
 
 There may be issue tracking that currently holds active discussion, regarding open issues, that is relevant to the content here.  What is ultimately decided may have effect upon what is described in these pages.  Currently, that seems to include:   
-[Mechanism for migrating portal rooms to plumbed rooms \#387](https://github.com/matrix-org/matrix-appservice-irc/issues/387)
