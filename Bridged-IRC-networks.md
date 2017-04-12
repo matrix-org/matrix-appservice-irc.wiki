@@ -8,10 +8,14 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
     <tr>
         <th>Name</th>
         <th>Room alias format</th>
+        <th>Appservice user</th>
+        <th>Comment</th>
     </tr>
     <tr>
         <td>freenode</td>
         <td>#freenode_#channame:matrix.org</td>
+        <td>@appservice-irc:matrix.org</td>
+        <td>All IRC networks used to be under this one.</td>
     </tr>
     <tr>
         <td>Moznet</td>
