@@ -30,6 +30,6 @@ For example freenode uses the syntaxes:
 
 ### And do it automatically?
 
-Again in direct chat with the appservice you can use `!storepass <string>` command to save a string that is sent in PASS command when your ghost (=your IRC-presence) connects if your network sends the PASS command to NickServ.
+Again in direct chat with the `@appservice-rc` you can use `!storepass <string>` command to save a string that is sent in PASS command when your ghost (=your IRC-presence) connects if your network sends the PASS command to NickServ.
 
 With freenode you can `!storepass nickname:password`, some only accept the `!storepass password` and some just ignore the command.
