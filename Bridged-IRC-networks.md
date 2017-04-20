@@ -60,6 +60,13 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
     <tr>
         <th>Name</th>
         <th>Room alias format</th>
+        <th>Appservice user</th>
         <th>Comment?</th>
+    <tr>
+        <td>PirateIRC</td>
+        <td></td>
+        <td>@pirateirc:diasp.in</td>
+        <td>Ran by Pirate Party India</td>
+    </tr>
     </tr>
 </table>
