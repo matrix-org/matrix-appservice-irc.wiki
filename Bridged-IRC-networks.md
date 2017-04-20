@@ -20,18 +20,26 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
     <tr>
         <td>Moznet</td>
         <td>#mozilla_#channame:matrix.org</td>
+        <td>@mozilla-irc:matrix.org</td>
+        <td></td>
     </tr>
     <tr>
         <td>OFTC</td>
         <td>#_oftc_#channame:matrix.org</td>
+        <td>@oftc-irc:matrix.org</td>
+        <td></td>
     </tr>
     <tr>
         <td>Snoonet</td>
         <td>#_snoonet_#channame:matrix.org</td>
+        <td>@snoonet-irc:matrix.org</td>
+        <td></td>
     </tr>
     <tr>
         <td>GIMPNet</td>
         <td>#_gimpnet_#channame:matrix.org</td>
+        <td>@gimpnet-irc:matrix.org</td>
+        <td></td>
     </tr>
 </table>
 
@@ -41,14 +49,20 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
     <tr>
         <th>Name</th>
         <th>Room alias format</th>
+        <th>Appservice user</th>
+        <th>Comment?</th>
     </tr>
     <tr>
         <td>hackint</td>
         <td>#channame:irc.hackint.org</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>darkfasel (experimental)</td>
         <td>#channame:darkfasel.net</td>
+        <td></td>
+        <td></td>
     </tr>
 </table>
 
