@@ -41,6 +41,18 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>@gimpnet-irc:matrix.org</td>
         <td></td>
     </tr>
+    <tr>
+        <td>EsperNet</td>
+        <td>#_espernet_#channame:matrix.org</td>
+        <td>@espernet-irc:matrix.org</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Rizon</td>
+        <td>#_rizon_#channame:matrix.org</td>
+        <td>@rizon-irc:matrix.org</td>
+        <td></td>
+    </tr>
 </table>
 
 ## Hosted by network itself
