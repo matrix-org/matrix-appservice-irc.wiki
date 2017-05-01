@@ -33,3 +33,9 @@ For example freenode uses the syntaxes:
 Again in direct chat with the `@appservice-rc` you can use `!storepass <string>` command to save a string that is sent in PASS command when your ghost (=your IRC-presence) connects if your network sends the PASS command to NickServ.
 
 With freenode you can `!storepass nickname:password`, some only accept the `!storepass password` and some just ignore the command.
+
+## Why I don't get messages from unregistered-to-IRC IRC users?
+
+The bridges on matrix.org automatically sets umode +R (+G at OFTC) for all ghosts instructing the IRC server to not send messages from unidentified users.
+
+When an IRC user sends a private message to Matrix user, the bridge converts it to a room and invites the Matrix user there. In the past, there have been PM spam bots causing 2000+ room invites in a short time and crashing Synapse (the Matrix homeserver software) on matrix.org taking the whole homeserver down and the best way to prevent this from happening again is requiring registration which should be available for all IRC users.
