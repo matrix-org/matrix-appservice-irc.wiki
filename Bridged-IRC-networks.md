@@ -73,7 +73,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
     <tr>
         <td>hackint</td>
         <td>#channame:irc.hackint.org</td>
-        <td></td>
+        <td>@appservice-irc:irc.hackint.org</td>
         <td></td>
     </tr>
     <tr>
