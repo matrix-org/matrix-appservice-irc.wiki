@@ -4,3 +4,4 @@ Some channels have opted to ban the Matrix IRC bridge to cut back on the large a
 
 * #ubuntu: Matrix users with the default `*[m]` nick still used are banned.
 * ##techsupport: All users from the matrix.org bridge are banned (`*!*@gateway/shell/matrix.org/*`)
+* #lobsters: The lobste.rs owner and channel admin @jcs will ban users for using the matrix bridge.
