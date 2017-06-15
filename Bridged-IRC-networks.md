@@ -98,7 +98,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>PirateIRC</td>
         <td>#pirateirc_#channel:diasp.in</td>
         <td>@pirateirc:diasp.in</td>
-        <td>Ran by Pirate Party India</td>
+        <td>Ran by Indian Pirates</td>
     </tr>
     </tr>
 </table>
