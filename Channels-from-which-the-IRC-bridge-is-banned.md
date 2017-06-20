@@ -8,4 +8,4 @@ Some channels have opted to ban the Matrix IRC bridge to cut back on the large a
 
 # OFTC
 
-* #tor-offtopic: All users from the matrix.org bridge are banned (`*!*@2001:470:1af1:101::*`)
+* #tor-offtopic: They have not banned the entire bridge, just one of the IP addresses it uses: `*!*@2001:470:1af1:101::*`
