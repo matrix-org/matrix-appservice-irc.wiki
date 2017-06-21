@@ -12,10 +12,28 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <th>Comment</th>
     </tr>
     <tr>
+        <td>EsperNet</td>
+        <td>#_espernet_#channame:matrix.org</td>
+        <td>@espernet-irc:matrix.org</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Foonetic</td>
+        <td>#_foonetic_#channame:matrix.org</td>
+        <td>@foonetic-irc:matrix.org</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>freenode</td>
         <td>#freenode_#channame:matrix.org</td>
         <td>@appservice-irc:matrix.org</td>
         <td>All IRC networks used to be under this appservice user.</td>
+    </tr>
+    <tr>
+        <td>GIMPNet</td>
+        <td>#_gimpnet_#channame:matrix.org</td>
+        <td>@gimpnet-irc:matrix.org</td>
+        <td>This includes both irc.gimp.org and irc.gnome.org, as they are the same thing</td>
     </tr>
     <tr>
         <td>Moznet</td>
@@ -30,33 +48,15 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td></td>
     </tr>
     <tr>
-        <td>Snoonet</td>
-        <td>#_snoonet_#channame:matrix.org</td>
-        <td>@snoonet-irc:matrix.org</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>GIMPNet</td>
-        <td>#_gimpnet_#channame:matrix.org</td>
-        <td>@gimpnet-irc:matrix.org</td>
-        <td>This includes both irc.gimp.org and irc.gnome.org, as they are the same thing</td>
-    </tr>
-    <tr>
-        <td>Foonetic</td>
-        <td>#_foonetic_#channame:matrix.org</td>
-        <td>@foonetic-irc:matrix.org</td>
-        <td></td>
-    </tr>
-    <tr>
         <td>Rizon</td>
         <td>#_rizon_#channame:matrix.org</td>
         <td>@rizon-irc:matrix.org</td>
         <td></td>
     </tr>
     <tr>
-        <td>EsperNet</td>
-        <td>#_espernet_#channame:matrix.org</td>
-        <td>@espernet-irc:matrix.org</td>
+        <td>Snoonet</td>
+        <td>#_snoonet_#channame:matrix.org</td>
+        <td>@snoonet-irc:matrix.org</td>
         <td></td>
     </tr>
 </table>
@@ -71,15 +71,15 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <th>Comment?</th>
     </tr>
     <tr>
-        <td>hackint</td>
-        <td>#channame:irc.hackint.org</td>
-        <td>@appservice-irc:irc.hackint.org</td>
-        <td></td>
-    </tr>
-    <tr>
         <td>darkfasel (experimental)</td>
         <td>#channame:darkfasel.net</td>
         <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>hackint</td>
+        <td>#channame:irc.hackint.org</td>
+        <td>@appservice-irc:irc.hackint.org</td>
         <td></td>
     </tr>
 </table>
