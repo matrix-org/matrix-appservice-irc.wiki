@@ -15,7 +15,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>freenode</td>
         <td>#freenode_#channame:matrix.org</td>
         <td>@appservice-irc:matrix.org</td>
-        <td>All IRC networks used to be under this one.</td>
+        <td>All IRC networks used to be under this appservice user.</td>
     </tr>
     <tr>
         <td>Moznet</td>
@@ -39,7 +39,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>GIMPNet</td>
         <td>#_gimpnet_#channame:matrix.org</td>
         <td>@gimpnet-irc:matrix.org</td>
-        <td></td>
+        <td>This includes both irc.gimp.org and irc.gnome.org, as they are the same thing</td>
     </tr>
     <tr>
         <td>Foonetic</td>
@@ -96,7 +96,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <th>Comment?</th>
     <tr>
         <td>PirateIRC</td>
-        <td>#pirateirc_#channel:diasp.in</td>
+        <td>#pirateirc_#channame:diasp.in</td>
         <td>@pirateirc:diasp.in</td>
         <td>Ran by Indian Pirates</td>
     </tr>
