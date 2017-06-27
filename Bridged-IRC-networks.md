@@ -86,7 +86,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 
 ## Hosted by third party
 
-*These bridges naturally have an permission to exist or they wouldn't work for having too many connections which require I-line to fix.*
+*These bridges naturally have an permission to exist or they wouldn't work for having too many connections which require an I:line to fix.*
 
 <table>
     <tr>
