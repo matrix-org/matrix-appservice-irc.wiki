@@ -81,11 +81,11 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <th>Comment?</th>
     </tr>
     <tr>
-        <td>darkfasel (experimental)</td>
+        <td>darkfasel</td>
         <td>#channame:darkfasel.net</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>@IRC-Darkfasel:darkfasel.net</td>
+        <td>None</td>
+        <td>Experimental and incomplete</td>
     </tr>
     <tr>
         <td>hackint</td>
