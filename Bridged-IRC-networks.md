@@ -82,6 +82,12 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>@appservice-irc:irc.hackint.org</td>
         <td></td>
     </tr>
+    <tr>
+        <td>IRCnet</td>
+        <td>#_ircnet_#channame:irc.snt.utwente.nl</td>
+        <td>@ircnet:irc.snt.utwente.nl</td>
+        <td>Hosted by SNT</td>
+    </tr>
 </table>
 
 ## Hosted by third party
