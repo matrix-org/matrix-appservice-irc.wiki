@@ -42,6 +42,12 @@ When an IRC user sends a private message to Matrix user, the bridge converts it 
 
 ## How do I change the topic?
 
+### If you are a moderator at Matrix and op at IRC
+
+Simply set the room topic at Matrix and it will automatically sync to IRC.
+
+### If you aren't op at IRC or the channel is -t
+
 Use the raw `TOPIC` command. Don't forget to prepend the `:` character before the sentence you will set as topic. For example:
 
 ```
