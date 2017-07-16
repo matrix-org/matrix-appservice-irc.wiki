@@ -6,7 +6,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 
 <table>
     <tr>
-        <th>Name</th>
+        <th>Network Name</th>
         <th>Room alias format</th>
         <th>Appservice user</th>
         <th>Room for Support</th>
@@ -74,7 +74,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 
 <table>
     <tr>
-        <th>Name</th>
+        <th>Network Name</th>
         <th>Room alias format</th>
         <th>Appservice user</th>
         <th>Room for Support</th>
@@ -109,17 +109,23 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 
 <table>
     <tr>
-        <th>Name</th>
+        <th>Network Name</th>
         <th>Room alias format</th>
         <th>Appservice user</th>
         <th>Room for Support</th>
         <th>Comment?</th>
+    <tr>
+        <td>fc00</td>
+        <td>#fc00-irc_#channame:m.trnsz.com</td>
+        <td>@fc00ircmtx:m.trnsz.com</td>
+        <td>None</td>
+        <td></td>
+    </tr>
     <tr>
         <td>PirateIRC</td>
         <td>#pirateirc_#channame:diasp.in</td>
         <td>@pirateirc:diasp.in</td>
         <td>#diasp.in:diasp.in</td>
         <td>Ran by Indian Pirates</td>
-    </tr>
     </tr>
 </table>
