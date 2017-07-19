@@ -28,6 +28,8 @@ For example freenode uses the syntaxes:
     * where nickname is optional assuming you are identifying for your current nickname
 * `register <password> <email>`
 
+In case you would already be registered to NickServ and possibly have IRC client running, instead of `register` you would use `identify <nickname> <password>` and then `group` to group your current nick under your existing account.
+
 ### And do it automatically?
 
 Again in direct chat with the `@appservice-irc` you can use `!storepass <string>` command to save a string that is sent in PASS command when your ghost (=your IRC-presence) connects if your network sends the PASS command to NickServ.
