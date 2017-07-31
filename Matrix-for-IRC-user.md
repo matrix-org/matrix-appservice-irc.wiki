@@ -9,7 +9,7 @@ Users connecting through the IRC bridge have nicknames ending to `[m]` for examp
 There are two types of bridged rooms at Matrix which can co-exist (even if in that case they look ugly to the Matrix rooms):
 
 * *Plumbed rooms* which are manually bridged from Riot's "manage integrations" menu which causes `MatrixBot` or similar nick to message *op nick that was entered in the manage integrations menu* asking for bridging permission.
-     * **WARNING: Answering "yes" to it will give ultimate control over your IRC channel at the Matrix side so don't reply so unless you are the one initiating the connection.**
+     * **WARNING: Answering "yes" to it will give the request sender control over bans and all settings of your IRC channel at the Matrix side so don't reply so unless you are the one initiating the connection. PowerLevel 100 cannot be removed by other people (only the user can decide to step down and deop themself).**
 * *Portal rooms* which are automatically created when a Matrix user joins your IRC channel on a [bridged network](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks).
 
 In order to gain moderator permissions (also known as power level 50 (or PL50)), which equals op at IRC with the exception of being unable to change power level of other users, you can op your Matrix connection. *[Because of a bug this may sometimes require opping twice.](https://github.com/matrix-org/matrix-appservice-irc/issues/457)*
