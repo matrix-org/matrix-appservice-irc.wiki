@@ -2,6 +2,7 @@ Some channels have opted to ban the Matrix IRC bridge to cut back on the large a
 
 # Freenode
 
+* **##espanol**: Possibly bans all users from the matrix.org bridge.
 * **#lobsters**: The lobste.rs owner and channel admin `jcs` will ban users for chatting with the bridge, appears to 'tolerate' lurkers.
 * **##techsupport**: All users from the matrix.org bridge are banned (`*!*@gateway/shell/matrix.org/*`)
 * **#ubuntu**: Matrix users with the default `*[m]` nick still used are banned.
