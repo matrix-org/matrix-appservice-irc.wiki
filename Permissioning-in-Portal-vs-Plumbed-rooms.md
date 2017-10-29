@@ -11,17 +11,21 @@ One way to look at a Portal room, is from a typical use case of a IRC-crossover 
 
 The Matrix users initially have no special status in a Matrix IRC Portal room or the bridged IRC channel, unless given by IRC channel Operators. And, there may be other factors limiting who may join, such as needing an IRC "key", or invitation. In these rooms, the balance of power very much resides on the IRC channel, and the Matrix side purposefully doesn't try to intrude too much into that.
 
-Currently, the only way to get operator privileges on the Matrix-side for this kind of room is to ask the bridge operator (e.g. [\#irc:matrix.org](https://riot.im/app/\#/room/\#irc:matrix.org) for Freenode/Moznet/OFTC/Snoonet/etc) or, if ops syncing is enabled, to get your Matrix user chanop status (+o) in the channel.
+Formerly, the only way to get operator privileges on the Matrix-side for this kind of room was to ask the bridge operator.  For IRC networks bridged via matrix.org the place to ask would be: (e.g. [\#irc:matrix.org](https://matrix.to/#/#irc:matrix.org). However, for bridged IRC Networks where "Op's Sync'ing" is enabled, anyone who gets Chan'Op' status (+o) in the bridged IRC channel becomes a PL-50 Moderator in the Matrix room.  
 
 ## Plumbed Rooms:
 Rooms that are created by a native Matrix user, grant the admin power to that user's MXID.  When this admin or another with sufficient power level subsequently gets permission to make the room bridged or "piped" into IRC, they are called "Plumbed" rooms.  A channel operator on the IRC side must give permission for the room to be "Plumbed".
 
 Other Matrix users can join, by alias, what appears to be just like any other contemporary Matrix room.  But, it is also bridged to IRC.
 
-In this model, the balance of power very much resides on Matrix (it has to, as different networks have different ideas of "permissions" and only Matrix can serve as the mediator between them). The moderators of the room are Matrix users, and they can control guest access, where to plumb the room into, etc.
+In this model, the balance of power **formerly** very much resided on Matrix side (it has to, as different networks have different ideas of "permissions" and only Matrix can serve as the mediator between them). The moderators of the room once were only Matrix users, and they can control guest access, where to plumb the room into, etc.
 
-The only way to get operator privileges on the Matrix-side for this kind of room is to ask the existing Matrix moderators in the room.
+Formerly, the only way to get elevated privileges on the Matrix-side for this kind of room was to ask the existing Matrix Admin's or Mod's in the room.  Now, where "Op's Sync'ing" is enabled, anyone who is made an "Op' " (+o) in the bridged IRC channel automatically becomes a PL-50 Moderator in the Matrix room. This is **not** reciprocal, whereas Matrix Admin's and Mod's are supplicants for the ability to unilaterally moderate, if they do not already have full control on IRC.  
+
+This Op's Sync'ing should give Matrix Admin's & Mod's pause before bridging, a.k.a. "linking".  If moderation does not occur in a bridged IRC room, such as when abuses intrude into Matrix, this does not bode well for a community.  Also, a rogue channel Op' on IRC could just kick and ban Matrix users on a whim, even for having an irc "nick' " with `[m]`.  And some IRCd implementations have a mass-kick or mass-ban function.  One should consider carefully the potential consequences, when attempting to build a community on Matrix.  It might be well advised to have control on the IRC side, before bridging an established community in a Matrix room, as a Plumbed Room. 
 
 ## Current Discussion:
 
-There may be issue tracking that currently holds active discussion, regarding open issues, that is relevant to the content here.  What is ultimately decided may have effect upon what is described in these pages.  Currently, that seems to include:   
+There may be issue tracking that currently holds active discussion, regarding open issues, that is relevant to the content here.  Op's Sync'ing for IRC Channel Operators has been heavily advocated.  What is ultimately decided may have effect upon what is described in these pages.  Currently, that seems to include:   
+
+[Enable ops syncing on matrix.org networks \#438](https://github.com/matrix-org/matrix-appservice-irc/issues/438)
