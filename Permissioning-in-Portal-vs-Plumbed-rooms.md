@@ -18,7 +18,7 @@ Rooms that are created by a native Matrix user, grant the admin power to that us
 
 Other Matrix users can join, by alias, what appears to be just like any other contemporary Matrix room.  But, it is also bridged to IRC.
 
-In this model, the balance of power **formerly** very much resided on Matrix side (it has to, as different networks have different ideas of "permissions" and only Matrix can serve as the mediator between them). The moderators of the room once were only Matrix users, and they can control guest access, where to plumb the room into, etc.
+In this model, the balance of power **formerly** very much resided on Matrix side (some think it has to, as different networks have different ideas of "permissions" and only Matrix can serve as the mediator between them). The moderators of the room once were only Matrix users, and they can control guest access, where to plumb the room into, etc.
 
 Formerly, the only way to get elevated privileges on the Matrix-side for this kind of room was to ask the existing Matrix Admin's or Mod's in the room.  Now, where "Op's Sync'ing" is enabled, anyone who is made an "Op' " (+o) in the bridged IRC channel automatically becomes a PL-50 Moderator in the Matrix room. This is **not** reciprocal, whereas Matrix Admin's and Mod's are supplicants for the ability to unilaterally moderate, if they do not already have full control on IRC.  
 
