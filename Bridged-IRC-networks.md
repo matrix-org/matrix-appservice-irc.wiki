@@ -101,6 +101,13 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>#_ircnet_#matrix-irc:irc.snt.utwente.nl</td>
         <td>Hosted by SNT</td>
     </tr>
+    <tr>
+        <td>random.sh</td>
+        <td>#channame:random.sh</td>
+        <td>@irc_bot:random.sh</td>
+        <td>#random:random.sh</td>
+        <td></td>
+    </tr>
 </table>
 
 ## Hosted by third party
