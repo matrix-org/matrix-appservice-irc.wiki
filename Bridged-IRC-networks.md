@@ -2,8 +2,6 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 
 ## Hosted on matrix.org
 
-*Freenode and Moznet don't have the leading `_` as they are older than the practice of putting the underscore to the beginning.*
-
 <table>
     <tr>
         <th>Network Name</th>
@@ -27,23 +25,23 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td></td>
     </tr>
     <tr>
-        <td>freenode</td>
+        <td>freenode<a href="#user-content-foot1"><sup>[1]</sup></a></td>
         <td>#freenode_#channame:matrix.org</td>
-        <td>@appservice-irc:matrix.org</td>
+        <td>@appservice-irc:matrix.org<a href="#user-content-foot2"><sup>[2]</sup></a></td>
         <td>#irc:matrix.org</td>
-        <td>All IRC networks used to be under this appservice user.</td>
+        <td></td>
     </tr>
     <tr>
-        <td>GIMPNet</td>
+        <td>GIMPNet<a href="#user-content-foot3"><sup>[3]</sup></a</td>
         <td>#_gimpnet_#channame:matrix.org</td>
         <td>@gimpnet-irc:matrix.org</td>
         <td>#irc:matrix.org</td>
-        <td>This includes both irc.gimp.org and irc.gnome.org, as they are the same thing</td>
+        <td></td>
     </tr>
     <tr>
         <td>Moznet</td>
         <td>#mozilla_#channame:matrix.org</td>
-        <td>@mozilla-irc:matrix.org</td>
+        <td>@mozilla-irc:matrix.org<a href="#user-content-foot1"><sup>[1]</sup></a></td>
         <td>#irc:matrix.org</td>
         <td></td>
     </tr>
@@ -81,11 +79,11 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <th>Comment?</th>
     </tr>
     <tr>
-        <td>darkfasel</td>
+        <td>darkfasel (experimental)</td>
         <td>#channame:darkfasel.net</td>
         <td>@IRC-Darkfasel:darkfasel.net</td>
         <td>None</td>
-        <td>Experimental and incomplete</td>
+        <td></td>
     </tr>
     <tr>
         <td>hackint</td>
@@ -121,6 +119,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <th>Appservice user</th>
         <th>Room for Support</th>
         <th>Comment?</th>
+    </tr>
     <tr>
         <td>fc00</td>
         <td>#fc00-irc_#channame:m.trnsz.com</td>
@@ -136,3 +135,8 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>Ran by Indian Pirates</td>
     </tr>
 </table>
+
+## Footnotes
+1. <a name="foot1"></a>Freenode and Moznet don't have the leading `_` as they are older than the practice of putting the underscore to the beginning.
+2. <a name="foot2"></a>All IRC networks used to be under this appservice user.
+3. <a name="foot3"></a>This includes both irc.gimp.org and irc.gnome.org, as they are the same thing.
