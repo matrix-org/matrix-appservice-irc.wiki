@@ -110,5 +110,5 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 
 ### Footnotes
 1. <a name="foot1"></a>Freenode and Moznet don't have the leading `_` as they are older than the practice of putting the underscore to the beginning.
-2. <a name="foot2"></a>All IRC networks used to be under this appservice user.
+2. <a name="foot2"></a>This appservice user doesn't have "freenode" in its name because in the past it was used for _all_ matrix.org-hosted bridges.
 3. <a name="foot3"></a>This includes both irc.gimp.org and irc.gnome.org, as they are the same thing.
