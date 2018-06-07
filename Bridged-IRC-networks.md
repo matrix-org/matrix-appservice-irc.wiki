@@ -107,7 +107,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>Matrix.org</td>
     </tr>
     <tr>
-        <td>Tweakers.net IRC</td>
+        <td>Tweakers.net</td>
         <td>#_tweakers_#channame:irc.snt.utwente.nl</td>
         <td>@tweakers:irc.snt.utwente.nl</td>
         <td>#tweakers-irc:utwente.io</td>
