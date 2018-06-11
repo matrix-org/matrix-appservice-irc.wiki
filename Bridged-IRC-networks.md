@@ -12,7 +12,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>darkfasel (experimental)</td>
         <td>#channame:darkfasel.net</td>
         <td>@IRC-Darkfasel:darkfasel.net</td>
-        <td>None</td>
+        <td>#darkfasel:darkfasel.net</td>
         <td>darkfasel</td>
     </tr>
     <tr>
