@@ -8,6 +8,7 @@ Some channels have opted to ban the Matrix IRC bridge to cut back on the large a
 * **#solus**, **#solus-dev**: All users from the matrix.org bridge are banned (`*!*@gateway/shell/matrix.org/x-*`)
 * **##techsupport**: All users from the matrix.org bridge are banned (`*!*@gateway/shell/matrix.org/*`)
 * **#ubuntu**: Matrix users with the default `*[m]` nick still used are banned.
+* **#bash**: banned all Matrix users as of 2018-06-04
 
 # OFTC
 
