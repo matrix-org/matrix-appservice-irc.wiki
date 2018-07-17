@@ -10,6 +10,9 @@ Some channels have opted to ban the Matrix IRC bridge to cut back on the large a
 * **#ubuntu**: Matrix users with the default `*[m]` nick still used are banned.
 * **#bash**: banned all Matrix users as of 2018-06-04
 
+# Foonetic
+* **#xkcd**: Bans all Matrix users as of ???
+
 # OFTC
 
 * **#tor-offtopic**: They have not banned the entire bridge, just one of the IP addresses it uses: `*!*@2001:470:1af1:101::*`
