@@ -61,7 +61,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>IRCnet</td>
         <td>#_ircnet_#channame:irc.snt.utwente.nl</td>
         <td>@ircnet:irc.snt.utwente.nl</td>
-        <td>#ircnet:matrix.org</td>
+        <td>#ircnet:utwente.io</td>
         <td>SNT</td>
     </tr>
     <tr>
