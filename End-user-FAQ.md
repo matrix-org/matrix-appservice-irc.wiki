@@ -57,3 +57,15 @@ Use the raw `TOPIC` command. Don't forget to prepend the `:` character before th
 ```
 
 will set `Welcome to the #foo channel!` as the topic for the `#foo` IRC channel.
+
+## I am a chanop and have a spam problem, how can I fix it without affecting Matrix users?
+
+You have likely attempted to use `mode +r` or similar which prevents unidentified users from joining the channel also affecting Matrix users. It's not the only way and you may wish to think about some other modes:
+
+* `MODE +S` requires SSL/TLS secured connection for joining and has for now also cut spambots. However it may require your non-Matrix users to reconfigure their clients to connect to port 6697 and set checkbox for using SSL/TLS.
+
+* `MODE +be $~a *!*@gateway/shell/matrix.org/*` bans unidentified users, while making Matrix users exempt from spam. However the drawback is that to ban a Matrix user, you would need to connect to Matrix to do it.
+
+* `MODE +q $~a` would quiet all unidentified users preventing them from talking and `/cs flags #channel *!*@gateway/shell/matrix.org/* +V` would give all Matrix users automatic voice on join overriding this. The drawback would be that you cannot quiet Matrix users anymore (note that the matrix-appservice-bridge doesn't understand quiets anyway) and it may look ugly/weird.
+
+* `MODE +m` & setting a bot to autovoice everyone with some delay from joining to the channel. This would likely require you to host something by yourself and it would also prevent using of quiet instead of ban, but would be the easiest solution for your users.
