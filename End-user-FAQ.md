@@ -18,6 +18,9 @@ Currently you have to add your IRC nick to your *keywords*. You can do this by o
 
 The word *keywords* is a link and by clicking it you can add/edit your keywords and add your IRC nick there to get pinged by it in the future.
 
+## I am getting kicked out of a bridged room with the  `err_needreggednick` error
+You need to register your username on the bridged IRC network that room (see next section). The name of the appservice account that kicked you can be used to tell [which network](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks).
+
 ## How do I register/identify to NickServ?
 
 Start by opening a direct chat with NickServ. It's generally `@_<network>_NickServ:homeserver.example.org`, though some networks omit the leading `_` like freenode: `@freenode_NickServ:matrix.org`. You can figure out the network prefix from [Bridged IRC networks](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks).
