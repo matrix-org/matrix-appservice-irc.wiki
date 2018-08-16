@@ -8,6 +8,8 @@ Simply open it again, the appservice will join on invite. You can find it from u
 
 Say `!nick YourNewNicknameHere` in direct chat with the appservice user.
 
+If it tells you `Failed to change nick: err_banonchan`, you need to identify yourself explicitly with your nickname (see below), or leave the registration-only channels you joined (you can quit every channel by sending `!quit` to the appservice user).
+
 ## Why don't I get notifications from IRC pings?
 
 Currently you have to add your IRC nick to your *keywords*. You can do this by opening *Settings* in *Riot Web* and under *NOTIFICATIONS* there is 
