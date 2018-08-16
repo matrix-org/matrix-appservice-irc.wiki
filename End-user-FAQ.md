@@ -8,7 +8,14 @@ Simply open it again, the appservice will join on invite. You can find it from u
 
 Say `!nick YourNewNicknameHere` in direct chat with the appservice user.
 
-If it tells you `Failed to change nick: err_banonchan`, you need to identify yourself explicitly with your nickname (see below), or leave the registration-only channels you joined (you can quit every channel by sending `!quit` to the appservice user).
+### I keep getting `err_banonchan`
+
+As the error message says, you are banned on some channel(s) where you are in. The error could be more helpful and actually say what is the channel in question, but that is a known issue in some IRCds.
+
+* If the channel simply bans all unidentified users, you need to identify yourself explicitly with your nickname (see below (_How do I register/identify to NickServ?_))
+* If the channel bans you specifically or all Matrix users, you may have to start leaving the rooms you suspect to potentially be the cause or leave all the channels you have joined (you can quit every channel by sending `!quit` to the appservice user which will also disconnect your nick from the network).
+
+Note that being quieted in the channel also results the same error message. The difference is that you can join channel, but not send any messages (which is a situation which the bridge doesn't handle and you will only see that message in the admin room as you send messages).
 
 ## Why don't I get notifications from IRC pings?
 
