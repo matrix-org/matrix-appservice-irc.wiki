@@ -78,6 +78,8 @@ You have likely attempted to use `mode +r` or similar which prevents unidentifie
 
 * `MODE +be $~a *!*@gateway/shell/matrix.org/*` bans unidentified users, while making Matrix users exempt from spam. However the drawback is that to ban a Matrix user, you would need to connect to Matrix to do it.
 
+* `MODE +q $~a` with the exemption `+e *!*@gateway/shell/matrix.org/*` (can be set in one command `MODE #channel +qe $~a *!*@gateway/shell/matrix.org/*`) will prevent anyone unregistered speaking in the channel (or changing nick) but will allow them to join. (While exempting the matrix bridge users). This allows people to read the topic and the channel (to get nick registration instructions) but not to post.
+
 * `MODE +q $~a` would quiet all unidentified users preventing them from talking and `/cs flags #channel *!*@gateway/shell/matrix.org/* +V` would give all Matrix users automatic voice on join overriding this. The drawback would be that you cannot quiet Matrix users anymore (note that the matrix-appservice-bridge doesn't understand quiets anyway) and it may look ugly/weird.
 
 * `MODE +m` & setting a bot to autovoice everyone with some delay from joining to the channel. This would likely require you to host something by yourself and it would also prevent using of quiet instead of ban, but would be the easiest solution for your users.
