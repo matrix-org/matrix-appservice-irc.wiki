@@ -19,6 +19,8 @@ Note that being quieted in the channel also results the same error message. The 
 
 ## Why don't I get notifications from IRC pings?
 
+*This section only applies for matrix-appservice-irc versions older than 0.11.0 released on 2018-08-XX.*
+
 Currently you have to add your IRC nick to your *keywords*. You can do this by opening *Settings* in *Riot Web* and under *NOTIFICATIONS* there is 
 
 > Messages containing keywords
@@ -26,6 +28,7 @@ Currently you have to add your IRC nick to your *keywords*. You can do this by o
 The word *keywords* is a link and by clicking it you can add/edit your keywords and add your IRC nick there to get pinged by it in the future.
 
 ## I am getting kicked out of a bridged room with the  `err_needreggednick` error
+
 You need to register your username on the bridged IRC network that room (see next section). The name of the appservice account that kicked you can be used to tell [which network](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks).
 
 ## How do I register/identify to NickServ?
@@ -49,8 +52,6 @@ Again in direct chat with the `@appservice-irc` you can use `!storepass <string>
 With freenode you can `!storepass nickname:password`, some only accept the `!storepass password` and some just ignore the command.
 
 ## Why I don't get messages from unregistered-to-IRC IRC users?
-
-*This section only applies for matrix-appservice-irc versions older than 0.11.0 released on 2018-08-XX.*
 
 The bridges on matrix.org automatically sets umode +R (+G at OFTC) for all ghosts instructing the IRC server to not send messages from unidentified users.
 
