@@ -29,3 +29,12 @@ This Op's Sync'ing should give Matrix Admin's & Mod's pause before bridging, a.k
 There may be issue tracking that currently holds active discussion, regarding open issues, that is relevant to the content here.  Op's Sync'ing for IRC Channel Operators has been heavily advocated.  What is ultimately decided may have effect upon what is described in these pages.  Currently, that seems to include:   
 
 [Enable ops syncing on matrix.org networks \#438](https://github.com/matrix-org/matrix-appservice-irc/issues/438)
+
+## See Also:
+https://github.com/MilkManzJourDaddy/matrix-org/wiki/Before-Bridging-to-IRC
+
+https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#double-bridging
+
+https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#multi-network-bridging
+
+https://github.com/matrix-org/matrix-appservice-irc/wiki/_compare/e85fbc9a4e2de126fd41accff38108101c4f3919...29a079b39d742f48c16f47f0f469878de77d9a3b
