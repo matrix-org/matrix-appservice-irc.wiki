@@ -57,6 +57,8 @@ The bridges on matrix.org automatically sets umode +R (+G at OFTC) for all ghost
 
 When an IRC user sends a private message to Matrix user, the bridge converts it to a room and invites the Matrix user there. In the past, there have been PM spam bots causing 2000+ room invites in a short time and crashing Synapse (the Matrix homeserver software) on matrix.org taking the whole homeserver down and the best way to prevent this from happening again is requiring registration which should be available for all IRC users.
 
+In order to allow messages from unidentified users, run e.g. `!cmd chat.freenode.net MODE YOURNICK -R`, you can get YOURNICK and the server with `!nick`.
+
 ## How do I change the topic?
 
 ### If you are a moderator at Matrix and op at IRC
