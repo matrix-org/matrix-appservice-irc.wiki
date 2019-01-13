@@ -10,12 +10,10 @@ Say `!nick YourNewNicknameHere` in direct chat with the [appservice user](https:
 
 ### I keep getting `err_banonchan`
 
-As the error message says, you are banned on some channel(s) where you are in. The error could be more helpful and actually say what is the channel in question, but that is a known issue in some IRCds.
+You are banned from the channel on the IRC side of the bridge, so the appservice kicks you out of the corresponding Matrix room.
 
 * If the channel simply bans all unidentified users, you need to identify yourself explicitly with your nickname (see below (_How do I register/identify to NickServ?_))
 * If the channel bans you specifically or all Matrix users, you may have to start leaving the rooms you suspect to potentially be the cause or leave all the channels you have joined (you can quit every channel by sending `!quit` to the [appservice user](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks) which will also disconnect your nick from the network).
-
-Note that being quieted in the channel also results the same error message. The difference is that you can join channel, but not send any messages (which is a situation which the bridge doesn't handle and you will only see that message in the admin room as you send messages).
 
 ## Why don't I get notifications from IRC pings?
 
