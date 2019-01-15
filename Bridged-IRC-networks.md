@@ -51,13 +51,6 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>Matrix.org</td>
     </tr>
     <tr>
-        <td>hackint<a href="#user-content-foot4"><sup>[4]</sup></a></td>
-        <td>#channame:irc.hackint.org</td>
-        <td>@appservice-irc:irc.hackint.org</td>
-        <td>#matrix:irc.hackint.org</td>
-        <td>hackint</td>
-    </tr>
-    <tr>
         <td>IRCnet</td>
         <td>#_ircnet_#channame:irc.snt.utwente.nl</td>
         <td>@ircnet:irc.snt.utwente.nl</td>
@@ -119,4 +112,4 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 1. <a name="foot1"></a>Freenode and Moznet don't have the leading `_` as they are older than the practice of putting the underscore to the beginning.
 2. <a name="foot2"></a>This appservice user doesn't have "freenode" in its name because in the past it was used for _all_ matrix.org-hosted bridges.
 3. <a name="foot3"></a>This includes both irc.gimp.org and irc.gnome.org, as they are the same thing.
-4. <a name="foot4"></a>Hackint is deprecating access to it from within Matrix on 2018/12/31. More Info at: https://hackint.org/#20181028_Matrix_Bridging_Sunset
+4. <a name="foot4"></a>Hackint closed their Matrix bridge on 2018/12/31. More Info at: https://hackint.org/#20181028_Matrix_Bridging_Sunset
