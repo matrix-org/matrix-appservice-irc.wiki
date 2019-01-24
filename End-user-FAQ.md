@@ -8,6 +8,10 @@ Simply open it again, the appservice will join on invite. You can find it from u
 
 Say `!nick YourNewNicknameHere` in direct chat with the [appservice user](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks).
 
+## How do I join password protected rooms with a key?
+
+Say `!join #channel key` in direct chat with the [appservice user](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks).
+
 ### I keep getting `err_banonchan`
 
 You are banned from the channel on the IRC side of the bridge, so the appservice kicks you out of the corresponding Matrix room.
