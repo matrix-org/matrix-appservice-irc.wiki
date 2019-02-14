@@ -79,13 +79,6 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>Indian Pirates</td>
     </tr>
     <tr>
-        <td>random.sh</td>
-        <td>#channame:random.sh</td>
-        <td>@irc_bot:random.sh</td>
-        <td>#random:random.sh</td>
-        <td>random.sh</td>
-    </tr>
-    <tr>
         <td>Rizon</td>
         <td>#_rizon_#channame:matrix.org</td>
         <td>@rizon-irc:matrix.org</td>
@@ -113,3 +106,4 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 2. <a name="foot2"></a>This appservice user doesn't have "freenode" in its name because in the past it was used for _all_ matrix.org-hosted bridges.
 3. <a name="foot3"></a>This includes both irc.gimp.org and irc.gnome.org, as they are the same thing.
 4. <a name="foot4"></a>Hackint closed their Matrix bridge on 2018/12/31. More Info at: https://hackint.org/#20181028_Matrix_Bridging_Sunset
+5. <a name="foot5"></a>Random.sh is no longer contactable. Status of the bridge is unknown.
