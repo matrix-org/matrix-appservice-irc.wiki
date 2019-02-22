@@ -49,15 +49,15 @@ In case you would already be registered to NickServ and possibly have IRC client
 
 ### And do it automatically?
 
-Again in direct chat with the `@appservice-irc` you can use `!storepass <string>` command to save a string that is sent in PASS command when your ghost (=your IRC-presence) connects if your network sends the PASS command to NickServ.
+Again in a direct chat with `@appservice-irc:matrix.org` you can use the `!storepass <string>` command to save a string that is sent as the PASS command to NickServ.
 
-With freenode you can `!storepass nickname:password`, some only accept the `!storepass password` and some just ignore the command.
+PASS commands are not standardised, and the format is up to the network. For instance, Freenode accepts `!storepass nickname:password`, whereas others only accept `!storepass password`. Some just ignore the command.
 
 ## Why I don't get messages from unregistered-to-IRC IRC users?
 
-The bridges on matrix.org automatically sets umode +R (+G at OFTC) for all ghosts instructing the IRC server to not send messages from unidentified users.
+The bridges on matrix.org automatically set umode +R (+G at OFTC) for all ghosts instructing the IRC server to not send messages from unidentified users.
 
-When an IRC user sends a private message to Matrix user, the bridge converts it to a room and invites the Matrix user there. In the past, there have been PM spam bots causing 2000+ room invites in a short time and crashing Synapse (the Matrix homeserver software) on matrix.org taking the whole homeserver down and the best way to prevent this from happening again is requiring registration which should be available for all IRC users.
+When an IRC user sends a private message to a Matrix user, the bridge converts it to a room and invites the Matrix user there. In the past, there have been PM spam bots causing 2000+ room invites in a short time and crashing Synapse (the Matrix homeserver software) on matrix.org taking the whole homeserver down. The best way to prevent this from happening again is thus requiring registration, which should be available for all IRC users.
 
 In order to allow messages from unidentified users, run e.g. `!cmd chat.freenode.net MODE YOURNICK -R`, you can get YOURNICK and the server with `!nick`.
 
