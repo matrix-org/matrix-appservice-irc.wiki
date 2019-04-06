@@ -35,7 +35,7 @@ The username for Freenode's NickServ is @freenode_NickServ:matrix.org.
 
 
 ## 4. Next register your nickname with NickServ. To do this send `REGISTER <password> <email>` to @freenode_NickServ:matrix.org.
-If your password was `aaronsinsecurepassword` and your email address was aaron@email.com, you would tell NickServ `REGISTER aaronsinsecurepassword aaron@email.com`.
+If your password was `aaronsinsecurepassword` and your email address was aaron@email.com, you would tell NickServ `REGISTER aaronsinsecurepassword aaron@email.com`. When you receive an email, follow the instructions to finalize the registration. Leave off the `/msg NickServ` part. You don't need to do this in Matrix since in the room you just created, you are already speaking directly to NickServ. 
 
 If you have already registered your nick, you can identify and get your existing nickname in the same way you would in any IRC client. Tell NickServ `IDENTIFY <nickname> <password>`.
 
