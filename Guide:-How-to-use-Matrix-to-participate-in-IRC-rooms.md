@@ -1,7 +1,7 @@
 ## This guide will cover using Matrix to participate in a Freenode IRC room.
 While the tutorial is specific to Freenode, the same general steps are applicable to any bridged IRC network.
 
-
+Short link to this guide: https://j.mp/matrix-irc-guide
 
 ### Prerequisites:
 - A Matrix account
