@@ -13,8 +13,6 @@ Matrix clients are not IRC clients. This has benefits and drawbacks. One benefit
 
 
 
-# Setting your nick
-
 ## 1. Start a room with @appservice-irc:matrix.org.
 This is how to you talk to the bridge, also known as the "appservice user" for the Freenode network. Each IRC network has a different appservice user. You can look up the appservice user for other networks [here](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks).
 
