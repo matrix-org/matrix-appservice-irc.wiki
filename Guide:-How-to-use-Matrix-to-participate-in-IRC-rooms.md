@@ -53,7 +53,7 @@ If your password was `aaronsinsecurepassword` then you would tell @appservice-ir
 
 
 ## 6. Now all that's left is to join a channel. 
-You can either tell the bridge to `!join <channel>` or join the channel by alias. For Freenode the alias format is `#frenode_#chan:matrix.org`. In Riot, you can either type this in to the room directory and hit enter or use `/join <room alias>`.
+You can either tell the bridge to `!join <channel>` or join the channel by alias. For Freenode the alias format is `#freenode_#chan:matrix.org`. In Riot, you can either type this in to the room directory and hit enter or use `/join <room alias>`.
 
 To join the room #kde on Freenode, you would tell @appservice-irc:matrix.org `!join #kde` or join through the alias #freenode_#kde:matrix.org.
 
