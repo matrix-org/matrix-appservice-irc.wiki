@@ -45,10 +45,10 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
     </tr>
     <tr>
         <td>GIMPNet<a href="#user-content-foot3"><sup>[3]</sup></a></td>
-        <td>#_gimpnet_#channame:matrix.org</td>
-        <td>@gimpnet-irc:matrix.org</td>
+        <td>#_gimpnet_#channame:gnome.org</td>
+        <td>@gimpnet-irc:gnome.org</td>
         <td>#irc:matrix.org</td>
-        <td>Matrix.org</td>
+        <td>Matrix.org / Gnome.org </td>
     </tr>
     <tr>
         <td>IRCnet</td>
