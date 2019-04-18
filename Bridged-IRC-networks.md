@@ -46,7 +46,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
     <tr>
         <td>GIMPNet<a href="#user-content-foot3"><sup>[3]</sup></a></td>
         <td>#_gimpnet_#channame:gnome.org</td>
-        <td>@gimpnet-irc:gnome.org</td>
+        <td>@gimpnet-irc:gnome.org<a href="#user-content-foot6"><sup>[6]</sup></a></td>
         <td>#irc:matrix.org</td>
         <td>Matrix.org / Gnome.org </td>
     </tr>
@@ -107,3 +107,4 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 3. <a name="foot3"></a>This includes both irc.gimp.org and irc.gnome.org, as they are the same thing.
 4. <a name="foot4"></a>Hackint closed their Matrix bridge on 2018/12/31. More Info at: https://hackint.org/#20181028_Matrix_Bridging_Sunset
 5. <a name="foot5"></a>Random.sh is no longer contactable. Status of the bridge is unknown.
+6. <a name="foot6"></a> The bridge has moved from matrix.org to gnome.org.
