@@ -99,6 +99,13 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>#tweakers-irc:utwente.io</td>
         <td>SNT</td>
     </tr>
+    <tr>
+        <td>irchighway</td>
+        <td>#irchighway_#channame:eggy.cc</td>
+        <td>@appservice-irc:eggy.cc</td>
+        <td>#eggster:eggy.cc</td>
+        <td>Eggy</td>
+    </tr>
 </table>
 
 ### Footnotes
