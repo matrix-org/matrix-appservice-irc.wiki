@@ -30,13 +30,6 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td></td>
     </tr>
     <tr>
-        <td>Foonetic</td>
-        <td>#_foonetic_#channame:matrix.org</td>
-        <td>@foonetic-irc:matrix.org</td>
-        <td>#irc:matrix.org</td>
-        <td>Matrix.org</td>
-    </tr>
-    <tr>
         <td>freenode<a href="#user-content-foot1"><sup>[1]</sup></a></td>
         <td>#freenode_#channame:matrix.org</td>
         <td>@appservice-irc:matrix.org<a href="#user-content-foot2"><sup>[2]</sup></a></td>
@@ -115,3 +108,4 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 4. <a name="foot4"></a>Hackint closed their Matrix bridge on 2018/12/31. More Info at: https://hackint.org/#20181028_Matrix_Bridging_Sunset
 5. <a name="foot5"></a>Random.sh is no longer contactable. Status of the bridge is unknown.
 6. <a name="foot6"></a> The bridge has moved from matrix.org to gnome.org.
+7. <a name="foot7"></a>Foonetic IRC has shut down. #xkcd channels moved to slashnet. http://wiki.xkcd.com/irc/Main_Page#Channel_Migration
