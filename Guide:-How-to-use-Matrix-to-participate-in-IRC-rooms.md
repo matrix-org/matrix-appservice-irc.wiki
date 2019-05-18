@@ -4,8 +4,8 @@ While the tutorial is specific to Freenode, the same general steps are applicabl
 Short link to this guide: https://j.mp/matrix-irc-guide
 
 ### Prerequisites:
-- A Matrix account
-- A Matrix client like Riot, many other Matrix clients are listed on https://matrix.org/docs/projects/try-matrix-now.html
+- A Matrix account which can be created at https://riot.im/app/
+- A Matrix client like Riot. Many other Matrix clients are listed on https://matrix.org/docs/projects/try-matrix-now.html
 
 Using Matrix to participate in IRC rooms is easy but before you start you should know a few things. 
 
@@ -64,10 +64,10 @@ To join the room #kde on Freenode, you would tell @appservice-irc:matrix.org `!j
 ## That's it. You are now using Matrix like an IRC bouncer.
 You can talk in IRC rooms using any Matrix client and you'll stay connected even if you close Riot. You gain all of the powers of Matrix like staying connected, push notifications, and you can pick up where you left off using a Matrix client on your phone.
 
-You may get an invite from "freenode-connect". This is an official Freenode bot. It has nothing to do with Matrix. You can join the room or ingore it, it doesn't matter.
+You may get an invite from "freenode-connect". This is an official Freenode bot. It has nothing to do with Matrix. You can join the room or ignore it, it doesn't matter.
 
 
 
 If you have further questions, check the FAQ https://github.com/matrix-org/matrix-appservice-irc/wiki/End-user-FAQ
 
-For other questions come ask in [#irc:matrix.org](https://matrix.to/#/#irc:matrix.org)
+For other questions come ask in [#irc:matrix.org](https://matrix.to/#/#irc:matrix.org) or in #matrix-irc on Freenode.
