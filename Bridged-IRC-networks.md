@@ -72,13 +72,6 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>Indian Pirates</td>
     </tr>
     <tr>
-        <td>Rizon</td>
-        <td>#_rizon_#channame:matrix.org</td>
-        <td>@rizon-irc:matrix.org</td>
-        <td>#irc:matrix.org</td>
-        <td>Matrix.org</td>
-    </tr>
-    <tr>
         <td>Snoonet</td>
         <td>#_snoonet_#channame:matrix.org</td>
         <td>@snoonet-irc:matrix.org</td>
