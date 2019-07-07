@@ -49,7 +49,7 @@ In case you would already be registered to NickServ and possibly have IRC client
 
 ### And do it automatically?
 
-Again in a direct chat with `@appservice-irc:matrix.org` you can use the `!storepass <string>` command to save a string that is sent as the PASS command to NickServ.
+Again in a direct chat with the [appservice user](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks) you can use the `!storepass <string>` command to save a string that is sent as the PASS command to NickServ.
 
 PASS commands are not standardised, and the format is up to the network. For instance, Freenode accepts `!storepass nickname:password`, whereas others only accept `!storepass password`. Some just ignore the command.
 
