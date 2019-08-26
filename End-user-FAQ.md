@@ -16,7 +16,7 @@ Say `!join #channel key` in direct chat with the [appservice user](https://githu
 
 You are banned from the channel on the IRC side of the bridge, so the appservice kicks you out of the corresponding Matrix room.
 
-* If the channel simply bans all unidentified users, you need to identify yourself explicitly with your nickname (see below (_How do I register/identify to NickServ?_))
+* If the channel simply bans all unidentified users, you need to identify yourself explicitly with your nickname (see below [How do I register/identify to NickServ?](./#how-do-i-registeridentify-to-nickserv)).
 * If the channel bans you specifically or all Matrix users, you may have to start leaving the rooms you suspect to potentially be the cause or leave all the channels you have joined (you can quit every channel by sending `!quit` to the [appservice user](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks) which will also disconnect your nick from the network).
 
 ## Why don't I get notifications from IRC pings?
