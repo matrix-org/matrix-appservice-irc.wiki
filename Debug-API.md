@@ -9,7 +9,7 @@ as well as perform maintenance functions such as cleaning up idle users or inspe
 All these endpoints presume you have access to the bridge and it's `as_token`.
 
 Endpoints
-- [#get-inspectusersregexuserregex](inspectUsers)
+- [inspectUsers](Debug-API#get-inspectusersregexuserregex)
 
 ### `GET /inspectUsers?regex={userRegex}`
 
