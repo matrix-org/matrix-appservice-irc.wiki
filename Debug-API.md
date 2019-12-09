@@ -8,9 +8,12 @@ as well as perform maintenance functions such as cleaning up idle users or inspe
 
 All these endpoints presume you have access to the bridge and it's `as_token`.
 
+This document assumes you are running 0.14.0 or greater. Behavior is documented from that version onwards.
+
 Endpoints
 - [GET inspectUsers](Debug-API#get-inspectusersregexuserregex)
 - [POST /killUser](Debug-API#post-killuser)
+- [POST /reapUsers](Debug-API#post-reapusers)
 
 ### `GET /inspectUsers?regex={userRegex}`
 
@@ -52,3 +55,21 @@ This will kill a connection to IRC for a given user on all networks they are con
 #### Response Body
 
 If a disconnection was successful, the bridge will emit "null". Otherwise it may emit an error message in plaintext.
+
+
+### `POST /reapUsers`
+
+This will kill multiple connections for users considered "idle". This is a powerful and expensive operation and should be taken with care.
+
+Idleness is calculated by how long it has been since a user has sent a message/joined/left a room. This is calulated by whether the appservice bot or it's users have seen the user perform any actions (i.e. left a IRC bridged room or sent a message). Due to limitations of Matrix, it is not possible to discover "lurkers".
+
+#### Request Parameters
+
+- `server` is the servername you wish to disconnect users from. This is the key of your server configuration object in the config section.
+- `since` is the number of hours a user has been idle for to be considered `idle`.
+- `reason` is the reason string to disconnect users with. E.g. "You have been idle for too long".
+- `dryrun` is whether to actually disconnect users, or just calculate which users should be disconnected and output it to the response.
+
+#### Response Body
+
+The bridge will "stream" logs to the client in plaintext format. Do not close the connection before the operation has finished.
