@@ -12,8 +12,11 @@ This document assumes you are running 0.14.0 or greater. Behavior is documented 
 
 Endpoints
 - [GET inspectUsers](Debug-API#get-inspectusersregexuserregex)
+- [POST /killPortal](Debug-API#post-reapusers)
 - [POST /killUser](Debug-API#post-killuser)
 - [POST /reapUsers](Debug-API#post-reapusers)
+- [GET /irc/$domain/user/$user_id](Debug-API#post-reapusers)
+- [POST /irc/$domain/user/$user_id](Debug-API#post-reapusers)
 
 ### `GET /inspectUsers?regex={userRegex}`
 
@@ -39,6 +42,10 @@ Endpoints
 }
 ```
 
+### `POST /killPortal`
+
+(TODO: This)
+
 ### `POST /killUser`
 
 This will kill a connection to IRC for a given user on all networks they are connected to.
@@ -56,7 +63,6 @@ This will kill a connection to IRC for a given user on all networks they are con
 
 If a disconnection was successful, the bridge will emit "null". Otherwise it may emit an error message in plaintext.
 
-
 ### `POST /reapUsers`
 
 This will kill multiple connections for users considered "idle". This is a powerful and expensive operation and should be taken with care.
@@ -73,3 +79,11 @@ Idleness is calculated by how long it has been since a user has sent a message/j
 #### Response Body
 
 The bridge will "stream" logs to the client in plaintext format. Do not close the connection before the operation has finished.
+
+### `GET /irc/$domain/user/$user_id`
+
+(TODO: This)
+
+### `POST /irc/$domain/user/$user_id`
+
+(TODO: This)
