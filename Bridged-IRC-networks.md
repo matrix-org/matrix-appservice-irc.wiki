@@ -92,6 +92,13 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
         <td>#eggster:eggy.cc</td>
         <td>Eggy</td>
     </tr>
+    <tr>
+        <td>W3C</td>
+        <td>#_w3c_#channame:matrix.org</td>
+        <td>@w3c-irc:matrix.org</td>
+        <td>#irc:matrix.org</td>
+        <td>Matrix.org</td>
+    </tr>
 </table>
 
 ### Footnotes
