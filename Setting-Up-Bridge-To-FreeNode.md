@@ -112,3 +112,5 @@ INFO:req [9wqzev2ot8s00] [[I->M] ] Ignoring non-message PM
 INFO:req onPrivateMessage: chat.freenode.net from=NickServ (null@chat.freenode.net) to=YourBridgeBotName (null@chat.freenode.net) action={"type":"notice","text":"You are now identified for \u0002YourBridgeBotName\u0002
 `````
 If you have this ```You are now identified for``` message there, then we managed successfully register and configure bridge bot. 
+
+To be continued... 
