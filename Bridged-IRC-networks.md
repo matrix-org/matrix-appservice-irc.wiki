@@ -91,7 +91,7 @@ Split from [the network wishlist issue](https://github.com/matrix-org/matrix-app
 1. <a name="foot1"></a>Freenode doesn't have the leading `_` as it is older than the practice of putting the underscore to the beginning.
 2. <a name="foot2"></a>This appservice user doesn't have "freenode" in its name because in the past it was used for _all_ matrix.org-hosted bridges.
 3. <a name="foot3"></a>This includes both irc.gimp.org and irc.gnome.org, as they are the same thing.
-4. <a name="foot4"></a>Hackint closed their Matrix bridge on 2018/12/31. More Info at: https://hackint.org/#20181028_Matrix_Bridging_Sunset
+4. <a name="foot4"></a>Hackint closed their Matrix bridge on 2018/12/31. More Info at: https://hackint.org/archive#20181028_Matrix_Bridging_Sunset
 5. <a name="foot5"></a>Random.sh is no longer contactable. Status of the bridge is unknown.
 6. <a name="foot6"></a> The bridge has moved from matrix.org to gnome.org.
 7. <a name="foot7"></a>Foonetic IRC has shut down. #xkcd channels moved to slashnet. http://wiki.xkcd.com/irc/Main_Page#Channel_Migration
