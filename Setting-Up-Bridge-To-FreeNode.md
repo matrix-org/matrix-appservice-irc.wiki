@@ -103,7 +103,7 @@ You will get a e-mail a verification code and instruction to send another comman
 ```
 /msg NickServ VERIFY REGISTER YourBridgeBotName veRiFicaTi0NcOde
 ```
-After that you cat run back your bridge, and check that your log now has lines like these:
+After that log out from chat, so your bot nick was not in use, run back your bridge, and check that your log now has lines like these:
 ```
 INFO:BridgedClient <YourBridgeBotName@chat.freenode.net#jf2sl5fzeuo00> Connecting to IRC server chat.freenode.net as YourBridgeBotName (user=matrixirc)
 ......
@@ -111,4 +111,4 @@ INFO:req onPrivateMessage: chat.freenode.net from=NickServ (null@chat.freenode.n
 INFO:req [9wqzev2ot8s00] [[I->M] ] Ignoring non-message PM
 INFO:req onPrivateMessage: chat.freenode.net from=NickServ (null@chat.freenode.net) to=YourBridgeBotName (null@chat.freenode.net) action={"type":"notice","text":"You are now identified for \u0002YourBridgeBotName\u0002
 `````
-If you have ```You are now identified for``` message there, then we managed successfully register and configure bridge bot. 
+If you have this ```You are now identified for``` message there, then we managed successfully register and configure bridge bot. 
