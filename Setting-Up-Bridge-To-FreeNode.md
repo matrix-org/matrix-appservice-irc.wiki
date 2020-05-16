@@ -125,13 +125,17 @@ At the previous section we used an IRC chat app, to register a nick name. Now we
 
 If everything goes ok, you will successfully join the chat. It is the very same NickServ bot we've communicated in previous section, now we are talking with him using out bridge. You can issue a ```HELP``` command to check that everything works well.
 
-Now it is a time to register a nick for you. First issue a command ```INFO``` and you will see what nick you are using now while chatting with NickServ. It should be like ```DiplayName[m]```. We will try to register it. In order to do that type 
+Now it is a time to register a nick for you. First issue a command 
+```
+INFO
+```
+and you will see what nick you are using now while chatting with NickServ. It should be like ```DiplayName[m]```. We will try to register it. In order to do that type 
 
 ```
 REGISTER MyAcc0unTpAssWword my-own@email.tld
 ```
 
-replacing ```MyAcc0unTpAssWword``` with a password you will use for a nick and ```my-own@email.tld``` with your own e-mail.
+replacing ```MyAcc0unTpAssWword``` with a password you will use for a nick and ```my-own@email.tld``` with your own e-mail. As you can see your nick is not mentioned here. We are registering your current nick, that you've seen typing ```INFO``` command.
 
 If ```NickServ``` replies you, that your account name is already occupied, you can change you desired nick using ```IDENTIFY MyUniqName[m]``` command and then try to register it again.
 
