@@ -125,7 +125,13 @@ At the previous section we used an IRC chat app, to register a nick name. Now we
 
 If everything goes ok, you will successfully join the chat. It is the very same NickServ bot we've communicated in previous section, now we are talking with him using out bridge. You can issue a ```HELP``` command to check that everything works well.
 
-Now it is a time to register a nick for you. First issue a command ```INFO``` and you will see what nick you are using now while chatting with NickServ. It should be like ```DiplayName[m]```. We will try to register it. In order to do that type ```REGISTER MyAcc0unTpAssWword my-own@email.tld``` replacing ```MyAcc0unTpAssWword``` with a password you will use for a nick and ```my-own@email.tld``` with your own e-mail.
+Now it is a time to register a nick for you. First issue a command ```INFO``` and you will see what nick you are using now while chatting with NickServ. It should be like ```DiplayName[m]```. We will try to register it. In order to do that type 
+
+```
+REGISTER MyAcc0unTpAssWword my-own@email.tld
+```
+
+replacing ```MyAcc0unTpAssWword``` with a password you will use for a nick and ```my-own@email.tld``` with your own e-mail.
 
 If ```NickServ``` replies you, that your account name is already occupied, you can change you desired nick using ```IDENTIFY MyUniqName[m]``` command and then try to register it again.
 
@@ -141,9 +147,17 @@ VERIFY REGISTER YourBridgeBotName AnotHeRveRiFicaTi0NcOde
 
 To find out the bridge bot ID, you should look into ```my_registration_file.yaml``` you've created while installing ```matrix-appservice-irc```, and find ```sender_localpart``` option there. If you changed nothing, it would be ```my_bot```, and so your bot ID is ```@my_bot@example.com``` (Where ```example.com``` is your matrix domain). Create personal chat with that bot, and issue it a command ```!help```. If it replies you with some sensible reply, everything works ok.
 
-First thing you'd better do, is to tell bot to store your password for your IRC nick, so you do not need to identify yourself when you reconnect. To do that type ```!storepass chat.freenode.net MyAcc0unTpAssWword``` then your password will be stored for your FreeNode IRC nickname, and will be used automatically by a bridge bot when you are back again.
+First thing you'd better do, is to tell bot to store your password for your IRC nick, so you do not need to identify yourself when you reconnect. To do that type 
+```
+!storepass chat.freenode.net MyAcc0unTpAssWword
+```
+ then your password will be stored for your FreeNode IRC nickname, and will be used automatically by a bridge bot when you are back again.
 
-Then you can join FreeNode IRC channel. Let's say it is ```##Linux``` (But please join some channel you really want to join). To join say to the bridge bot ```!join ##linux``` (once again replace ```##Linux``` with a channel you need), and on the same instance, bridge bot will bridge that channel to a matrix chat room, and you will be automatically invited to it. Just accept the invitation.
+Then you can join FreeNode IRC channel. Let's say it is ```##Linux``` (But please join some channel you really want to join). To join say to the bridge bot 
+```
+!join ##linux
+```
+(once again replace ```##Linux``` with a channel you need), and on the same instance, bridge bot will bridge that channel to a matrix chat room, and you will be automatically invited to it. Just accept the invitation.
 
 Now you can chat as much as you can.
 
