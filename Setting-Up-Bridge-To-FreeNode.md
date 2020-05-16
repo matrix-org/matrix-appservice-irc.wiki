@@ -144,7 +144,7 @@ The second case where it can go wrong: FreeNode allows to register only two nick
 If everything went right, and you get positive reply from ```NikcServ``` go, check your e-mail for a verification code, and type it as it is advised in the verification letter, (though ignoring ```/msg NickServ``` part):
 
 ```
-VERIFY REGISTER YourBridgeBotName AnotHeRveRiFicaTi0NcOde
+VERIFY REGISTER DiplayName[m] AnotHeRveRiFicaTi0NcOde
 ```
 
 ### Communicating with bridge bot
