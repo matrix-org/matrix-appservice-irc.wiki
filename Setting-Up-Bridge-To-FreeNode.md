@@ -4,9 +4,9 @@ Main problem with FreeNode is that, some channels accept only registered users, 
 
 ## Initial setup and config example.
 
-Let's imagine you have a your homeserver have beet set up at ```example.com``` domain and your user name is ```user```.
+Let's imagine your homeserver have been set up at ```example.com``` domain and your user name is ```user```.
 
-First you should follow the basic installation instructions, we will repeat here. Follow this (HOWTO)[https://github.com/matrix-org/matrix-appservice-irc/blob/master/HOWTO.md] using this server section sample as an inspiration.
+First you should follow the basic installation instructions, we will repeat here. Follow this [HOWTO](https://github.com/matrix-org/matrix-appservice-irc/blob/master/HOWTO.md) using this server section sample as an inspiration.
 
 ```
   servers:
