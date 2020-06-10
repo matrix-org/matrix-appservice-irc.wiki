@@ -87,11 +87,11 @@ Then set up nick and password for your bridge bot. Nick for a bridge but should 
 Then change ```aliasTemplate:``` and  ```userTemplate:```. Using a ```_freenode``` prefix is a kind of tradition. So you can just copy these lines to your config, if you do not want some custom names for bridged rooms and users.
 
 ## Registering a bot nick
-Freenode has quite strict rules about registration. They do not allow nick being logged it twice, and they do not allow to register more then two nicks per e-mail. So it you have some nick already registered for your e-mail, you better to prepare a new e-mail for registering your bot.
+Freenode has quite strict rules about registration. They do not allow nick being logged in twice, and they do not allow to register more then two nicks per e-mail. So if you have some nick already registered for your e-mail, you better prepare a new e-mail for registering your bot.
 
 So check, that your bridge is not running and not connected to irc using bot's nick, find some irc-chat program, and connect to freenode using your bot nick. Web chat https://webchat.freenode.net/ can be a good solution. Do not provide a password, since it is not registered yet, and connect to #freenode room.
 
-Once we connected we will interact with ```NickServ``` bot using ``\msg``` command in order to register our bot nick. Issue a command 
+Once we connected we will interact with ```NickServ``` bot using ```\msg``` command in order to register our bot nick. Issue a command 
 
 ```
 /msg NickServ REGISTER YourPasswordFromConfigFile your-email@domain.tld
