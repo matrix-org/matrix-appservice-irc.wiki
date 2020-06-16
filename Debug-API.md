@@ -6,7 +6,7 @@ Documentation for the Debug API
 The Debug API allows administrators of a bridge to control the IRC bridge without having to restart the bridge,
 as well as perform maintenance functions such as cleaning up idle users or inspecting connected users.
 
-All these endpoints presume you have access to the bridge and it's `as_token`. Every request must contain `access_token={as_token}` as part of it's query parameters.
+All these endpoints presume you have access to the bridge and its `as_token`. Every request must contain `access_token={as_token}` as part of it's query parameters.
 
 This document assumes you are running `0.14.0` or greater. Behavior is documented from that version onwards.
 
