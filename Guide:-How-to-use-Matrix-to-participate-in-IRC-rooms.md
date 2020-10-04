@@ -4,8 +4,8 @@ While the tutorial is specific to Freenode, the same general steps are applicabl
 Short link to this guide: https://j.mp/matrix-irc-guide
 
 ### Prerequisites:
-- A Matrix account which can be created at https://riot.im/app/
-- A Matrix client like Riot. Many other Matrix clients are listed on https://matrix.org/docs/projects/try-matrix-now.html
+- A Matrix account which can be created at https://app.element.io/#/welcome
+- A Matrix client like Element. Many other Matrix clients are listed on https://matrix.org/docs/projects/try-matrix-now.html
 
 Using Matrix to participate in IRC rooms is easy but before you start you should know a few things. 
 
