@@ -12,6 +12,12 @@ Say `!nick YourNewNicknameHere` in direct chat with the [appservice user](https:
 
 Say `!join #channel key` in direct chat with the [appservice user](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks).
 
+## I get "You are not invited to this room" when trying to join a channel
+
+The owners of the channel (or the Matrix side admins) have made this channel private. You can still attempt to join by:
+
+Say `!join #channel` in direct chat with the [appservice user](https://github.com/matrix-org/matrix-appservice-irc/wiki/Bridged-IRC-networks).
+
 ### I keep getting `err_banonchan`
 
 You are banned from the channel on the IRC side of the bridge, so the appservice kicks you out of the corresponding Matrix room.
