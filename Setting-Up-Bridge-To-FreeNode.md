@@ -1,6 +1,6 @@
-This is a guide that tries to explain how to configure bridge to Frinode IRC sever step by step. Connecting to FreeNode bride is a bit tricky task, I hope this guide will help.
+This is a guide that tries to explain how to configure the bridge between Matrix and the Freenode IRC network step by step.
 
-Main problem with FreeNode is that, some channels accept only registered users, and in order to bridge properly you should register two users. First you should register user, you will use for communication, and, second you need to register a user for you bridge bot. This is not quite obvious action. So let's go step by step.
+Some Freenode channels accept only registered users, and in order to bridge properly you should register two users. First you should register user, you will use for communication, and, second you need to register a user for your bridge bot. 
 
 ## Initial setup and config example.
 
