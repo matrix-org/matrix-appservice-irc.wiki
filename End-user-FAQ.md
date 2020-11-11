@@ -96,3 +96,9 @@ You have likely attempted to use `mode +r` or similar which prevents unidentifie
 * `MODE +q $~a` would quiet all unidentified users preventing them from talking and `/cs flags #channel *!*@gateway/shell/matrix.org/* +V` would give all Matrix users automatic voice on join overriding this. The drawback would be that you cannot quiet Matrix users anymore (note that the matrix-appservice-bridge doesn't understand quiets anyway) and it may look ugly/weird.
 
 * `MODE +m` & setting a bot to autovoice everyone with some delay from joining to the channel. This would likely require you to host something by yourself and it would also prevent using of quiet instead of ban, but would be the easiest solution for your users.
+
+# How do I setup a bridge between an IRC network and a Matrix room which I have created or administer?
+
+First you may wish to ensure you have understood the distinction between "Portal" and "Plumbed" rooms, as explained at: https://matrix.org/bridges/
+
+To setup a plumbed room follow the following guide by the Matrix developers:  https://medium.com/@RiotChat/new-irc-integrations-oftc-and-snoonet-b88883a58303
