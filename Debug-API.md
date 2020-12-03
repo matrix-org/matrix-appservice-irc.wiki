@@ -12,7 +12,7 @@ This document assumes you are running `0.14.0` or greater. Behavior is documente
 
 Endpoints
 - [GET inspectUsers](Debug-API#get-inspectusersregexuserregex)
-- [POST /killPortal](Debug-API#post-reapusers)
+- [POST /killRoom](Debug-API#post-killRoom)
 - [POST /killUser](Debug-API#post-killuser)
 - [POST /reapUsers](Debug-API#post-reapusers)
 - [GET /irc/$domain/user/$user_id](Debug-API#post-reapusers)
@@ -42,7 +42,7 @@ Endpoints
 }
 ```
 
-### `POST /killPortal`
+### `POST /killRoom`
 
 (TODO: This)
 
