@@ -13,7 +13,7 @@ Some channels have opted to ban the Matrix IRC bridge to cut back on the large a
   * Unbanned as of 3/10/18. Thanks :tada: 
 * **##c** banned since before 2019-03-04T15:06:58+0200 (original timestamp lost)
 * **#openbsd** ($j:#openbsd-bans) All users from the matrix.org bridge are banned ([#openbsd-bans] `*!*@gateway/shell/matrix.org/*` banned on 2018-12-11T05:29:03+0200)
-* **#wikipedia** All users using the matrix.org bridge are banned (`!*@*shell/matrix.org*`)
+* **#wikipedia** ($j:#wikimedia-bans) All users using the matrix.org bridge are banned (`!*@*shell/matrix.org*`)
 # Foonetic
 * **#xkcd**: Bans all Matrix users as of ???
 
