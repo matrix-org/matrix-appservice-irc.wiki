@@ -97,6 +97,12 @@ You have likely attempted to use `mode +r` or similar which prevents unidentifie
 
 * `MODE +m` & setting a bot to autovoice everyone with some delay from joining to the channel. This would likely require you to host something by yourself and it would also prevent using of quiet instead of ban, but would be the easiest solution for your users.
 
+## My messages aren't going to IRC
+
+If you see "Message could not be sent to #XXXXX", there may be a quiet list on the IRC side.
+
+To check the status of the quiet list use `MODE +q` on IRC and compare to the above anti-spam settings.
+
 # How do I setup a bridge between an IRC network and a Matrix room which I have created or administer?
 
 First you may wish to ensure you have understood the distinction between "Portal" and "Plumbed" rooms, as explained at: https://matrix.org/bridges/
