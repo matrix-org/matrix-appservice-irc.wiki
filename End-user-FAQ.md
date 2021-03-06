@@ -1,3 +1,5 @@
+**This page is deprecated in favour of [the official docs](https://matrix-org.github.io/matrix-appservice-irc/latest/usage.html).**
+
 *Frequently asked questions by people who aren't running the IRC bridge by themselves.*
 
 ## What do I do if I already closed direct chat with the appservice?
