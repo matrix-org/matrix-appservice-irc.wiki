@@ -50,7 +50,7 @@ First you should follow the basic installation instructions, we will repeat here
           matrixToIrc:
             initial: false
             incremental: false
-
+        rooms:
           - room: "!fuasirouddJoxtwfge:localhost"
             matrixToIrc:
               initial: false
