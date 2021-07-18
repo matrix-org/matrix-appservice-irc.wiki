@@ -1,3 +1,5 @@
+**This wiki is [now deprecated](https://github.com/matrix-org/matrix-appservice-irc/issues/1309) in favour of [the hosted documentation](https://matrix-org.github.io/matrix-appservice-irc/latest/index.html). This page will be available from the documentation as of the next release.**
+
 Split from [the network wishlist issue](https://github.com/matrix-org/matrix-appservice-irc/issues/208).
 
 <table>
